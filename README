@@ -1,103 +1,41 @@
-# 👕 AI Virtual Try-On — Smart Mirror
+# 👕 Virtual Try-On
 
-> A computer-vision-based virtual try-on system designed as a feature of a multipurpose smart mirror, allowing users to visualize clothing on themselves through a camera-based interface.
-
-<p align="center">
-
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-red?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-Pose%20Detection-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer-Vision-orange?style=for-the-badge)
-
-</p>
-
----
+A computer-vision-based virtual try-on system that allows users to visualize clothing on themselves using a webcam.
 
 ## 📌 Overview
 
-**AI Virtual Try-On** is a computer-vision-based virtual fitting system developed as a feature of a **multipurpose smart mirror**.
+Virtual Try-On is a Python-based computer vision project that uses a webcam to detect the user's body position and overlay clothing assets onto the detected body region.
 
-The system uses a camera feed to detect the user's body position and dynamically place a clothing item over the user's appearance, creating a virtual representation of how the selected clothing may look.
+The project was developed as a prototype for a smart mirror system and explores how computer vision can be used to create interactive and contactless clothing try-on experiences.
 
-The project explores the use of **computer vision, pose estimation, image processing, and real-time camera interaction** to create an interactive shopping experience.
+## ✨ Features
 
----
-
-## 🎯 Problem Statement
-
-Online clothing shopping makes it difficult for customers to understand how a particular outfit may look on them before making a purchase.
-
-Traditional physical try-on experiences also require users to manually change clothes.
-
-This project aims to explore a contactless alternative by allowing users to:
-
-- Stand in front of a camera
-- Detect their body position
-- Select a clothing item
-- Virtually visualize the clothing
-- Interact with the system through a smart-mirror-style interface
-
----
-
-## ✨ Key Features
-
-### 👤 Real-Time User Detection
-
-The system processes live camera frames and identifies the user's position.
-
-### 🧍 Pose / Landmark Detection
-
-Body landmarks are used to understand the user's position and determine where clothing should be placed.
-
-### 👕 Virtual Clothing Overlay
-
-Selected clothing assets are dynamically positioned over the detected body region.
-
-### 📷 Real-Time Camera Processing
-
-The system continuously processes webcam frames to provide an interactive try-on experience.
-
-### 🪞 Smart Mirror Concept
-
-The virtual try-on functionality is designed as one component of a larger multipurpose smart-mirror system.
-
-### ⚡ Interactive Experience
-
-The system is designed to allow users to experiment with clothing without physically changing outfits.
-
----
+- Real-time webcam processing
+- Human pose / landmark detection
+- Virtual clothing overlay
+- Clothing image resizing and positioning
+- Real-time body tracking
+- Transparent clothing image support
+- Interactive virtual fitting experience
+- Smart mirror concept
 
 ## 🧠 How It Works
 
-The application follows a computer-vision pipeline:
+The application follows this basic pipeline:
 
 ```text
-                    Webcam
-                       │
-                       ▼
-               Capture Video Frame
-                       │
-                       ▼
-              Image Preprocessing
-                       │
-                       ▼
-              Human Detection /
-              Landmark Detection
-                       │
-                       ▼
-             Identify Body Position
-                       │
-                       ▼
-            Calculate Clothing Area
-                       │
-                       ▼
-              Load Clothing Asset
-                       │
-                       ▼
-           Resize / Position Garment
-                       │
-                       ▼
-             Overlay on Video Frame
-                       │
-                       ▼
-              Real-Time Try-On
+Webcam
+   ↓
+Capture Video Frame
+   ↓
+Detect Human Body
+   ↓
+Detect Body Landmarks
+   ↓
+Calculate Clothing Position
+   ↓
+Resize Clothing
+   ↓
+Overlay Clothing
+   ↓
+Display Real-Time Result
